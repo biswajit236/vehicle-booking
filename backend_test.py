@@ -231,9 +231,9 @@ class VehicleBookingAPITester:
     def test_invalid_endpoints(self):
         """Test error handling for invalid endpoints"""
         tests = [
-            ("Invalid Vehicle ID", "GET", "vehicles/invalid-id", 404),
-            ("Invalid User ID", "GET", "users/invalid-id", 404),
-            ("Invalid Booking ID", "PATCH", "bookings/invalid-id/cancel", 404),
+            ("Invalid Vehicle ID", "GET", "vehicles/invalid-id", 404, None),
+            ("Invalid User ID", "GET", "users/invalid-id", 404, None),
+            ("Invalid Booking ID", "PATCH", "bookings/invalid-id/cancel", 404, None),
             ("Duplicate Email Registration", "POST", "auth/register", 400, {
                 "name": "Test User",
                 "email": self.test_user['email'] if self.test_user else "test@test.com",
