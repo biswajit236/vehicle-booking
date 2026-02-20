@@ -1,0 +1,181 @@
+{
+  "project_name": "Velocita - Modern Vehicle Booking Platform",
+  "design_philosophy": {
+    "identity": "The Anti-AI Designer (E1)",
+    "core_principles": [
+      "Fusion over Imitation: Mix Swiss precision with automotive fluidity.",
+      "Emotion First: Evoke 'Freedom' and 'Reliability'.",
+      "Content is King: Vehicle imagery must be heroic.",
+      "Zoom In: Detail shots for trust.",
+      "Negative Space: Luxurious padding (3x standard)."
+    ],
+    "hall_of_shame": [
+      "Purple/Teal gradients (Overused SaaS look).",
+      "Center-Everything (Boring). Use asymmetry.",
+      "Generic 'Inter' everywhere. Use Space Grotesk for headers.",
+      "Full-screen gradients. Use subtle noise/grain instead."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Space Grotesk, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tighter leading-[0.9]",
+      "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-semibold tracking-tight",
+      "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "caption": "text-sm font-medium tracking-wider uppercase text-muted-foreground"
+    },
+    "pairing_strategy": "The 'Swiss Brutalist' - Space Grotesk for engineered, technical headers paired with the friendly, legible DM Sans for interface text."
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "primary": {
+        "name": "International Klein Blue",
+        "hex": "#002FA7",
+        "tailwind": "bg-blue-700 text-white hover:bg-blue-800"
+      },
+      "secondary": {
+        "name": "Volt Lime",
+        "hex": "#CCFF00",
+        "tailwind": "bg-lime-400 text-black hover:bg-lime-500"
+      },
+      "background": {
+        "name": "Off-White Mist",
+        "hex": "#F8F9FA",
+        "tailwind": "bg-slate-50"
+      },
+      "surface": {
+        "name": "Pure White",
+        "hex": "#FFFFFF",
+        "tailwind": "bg-white"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "secondary": "#64748B",
+        "tailwind_primary": "text-slate-900",
+        "tailwind_secondary": "text-slate-500"
+      },
+      "border": {
+        "name": "Subtle Grey",
+        "hex": "#E2E8F0",
+        "tailwind": "border-slate-200"
+      }
+    },
+    "gradients": "None. Use solid blocks of color or subtle mesh gradients in backgrounds only."
+  },
+  "layout_strategies": {
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-6 md:px-12",
+      "section_padding": "py-24 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "grid_system": {
+      "marketing": "Grid-cols-12 with asymmetric spans (8/4 or 7/5). Never 6/6.",
+      "catalog": "Grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8. Cards must use aspect-ratio-square or 4/3.",
+      "dashboard": "Sidebar (fixed 280px) + Fluid Content Area. Grid-cols-4 for stats."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-4 font-bold text-lg transition-transform hover:-translate-y-1 hover:shadow-lg active:scale-95",
+      "secondary": "rounded-full px-8 py-4 font-medium border border-slate-200 hover:bg-slate-100 transition-colors",
+      "ghost": "rounded-md px-4 py-2 hover:bg-slate-100 text-slate-600 font-medium"
+    },
+    "cards": {
+      "vehicle": "group relative overflow-hidden rounded-2xl bg-white border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500. Image scale on hover.",
+      "stat": "p-6 rounded-xl bg-white border border-slate-100 shadow-[0_2px_10px_rgba(0,0,0,0.03)]"
+    },
+    "inputs": {
+      "style": "h-14 rounded-xl border-slate-200 bg-slate-50 px-4 focus:ring-2 focus:ring-blue-700 focus:bg-white transition-all font-medium placeholder:text-slate-400"
+    },
+    "navigation": {
+      "style": "Floating glassmorphism. backdrop-blur-xl bg-white/80 border border-white/20 shadow-sm rounded-full mx-auto mt-6 max-w-2xl px-8 h-16 flex items-center justify-between"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hard": "shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] (Use sparingly for Brutalist moments)"
+    },
+    "borders": "1px solid rgba(0,0,0,0.08)",
+    "radius": "rounded-2xl or rounded-3xl for containers, rounded-full for buttons",
+    "micro_interactions": "All interactive elements must scale down (0.98) on click. Images must scale up (1.05) on hover."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "presets": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 40 },
+        "whileInView": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.8, "ease": [0.22, 1, 0.36, 1] }
+      },
+      "stagger_container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.1 }
+        }
+      }
+    }
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1569781195388-04bfbc91506d",
+      "alt": "White Luxury Sports Car Studio",
+      "category": "Hero Background"
+    },
+    "catalog": [
+      {
+        "url": "https://images.unsplash.com/photo-1690747945386-334cf5d5ec56",
+        "alt": "White Sports Coupe",
+        "category": "Car - Luxury"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676288176820-a5a954d81e6e",
+        "alt": "Showroom Sedan",
+        "category": "Car - Sedan"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7952439/pexels-photo-7952439.jpeg",
+        "alt": "Ducati Motorcycle Beach",
+        "category": "Bike - Sport"
+      },
+      {
+        "url": "https://images.pexels.com/photos/19871522/pexels-photo-19871522.jpeg",
+        "alt": "Black Mercedes Sprinter",
+        "category": "Van - Luxury"
+      }
+    ],
+    "lifestyle": [
+      {
+        "url": "https://images.pexels.com/photos/10645534/pexels-photo-10645534.jpeg",
+        "alt": "Couple with Motorcycle",
+        "category": "Lifestyle - Freedom"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run 'yarn add framer-motion clsx tailwind-merge' immediately.",
+    "2. FONT SETUP: Import 'Space Grotesk' and 'DM Sans' from Google Fonts in index.css.",
+    "3. SHADCN OVERRIDE: Do NOT use default Shadcn styles. Override border-radius to '1rem' (16px) or '1.5rem' (24px). Remove all default 'zinc' colors and replace with the custom palette.",
+    "4. GRID LAYOUT: For the catalog, use a masonry-style grid or a strict 3-column grid with 'aspect-[4/3]' images. Do NOT use simple list views.",
+    "5. DATA-TESTID: Every button, input, and card MUST have a data-testid attribute (e.g., 'vehicle-card-1', 'book-now-btn').",
+    "6. ACCESSIBILITY: Ensure text contrast ratio is > 4.5:1. The primary blue #002FA7 is safe on white.",
+    "7. NO PLACEHOLDERS: Use the provided image URLs. Do not use 'via.placeholder.com'."
+  ],
+  "UNIVERSAL_GUIDELINES": [
+    "Use 2-3x more spacing than feels comfortable.",
+    "Dark colors look good when used independently without gradients.",
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "NEVER use transition: all.",
+    "NEVER use AI assistant Emoji characters."
+  ]
+}
