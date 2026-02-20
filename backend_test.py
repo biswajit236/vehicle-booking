@@ -147,8 +147,23 @@ class VehicleBookingAPITester:
 
     def test_create_booking(self):
         """Test creating a booking"""
-        if not self.test_user or not self.test_vehicle_id:
-            self.log_test("Create Booking", False, "No test user or vehicle available")
+        if not self.test_user:
+            self.log_test("Create Booking", False, "No test user available")
+            return False, {}
+            
+        # Find an available vehicle first
+        try:
+            response = requests.get(f"{self.base_url}/vehicles?status=available", timeout=10)
+            if response.status_code == 200:
+                available_vehicles = response.json()
+                if available_vehicles:
+                    self.test_vehicle_id = available_vehicles[0]['id']
+                    print(f"   Using available vehicle ID: {self.test_vehicle_id}")
+                else:
+                    self.log_test("Create Booking", False, "No available vehicles found")
+                    return False, {}
+        except Exception as e:
+            self.log_test("Create Booking", False, f"Failed to find available vehicle: {e}")
             return False, {}
             
         today = datetime.now()
